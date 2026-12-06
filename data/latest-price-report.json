@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T01:47:52.426922+00:00",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-06T08:35:48.330631+00:00",
+  "date": "2026-12-06",
   "areas": [
     "gresik",
     "lamongan"
@@ -12,7 +12,227 @@
   },
   "records": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "beras-premium",
+      "commodity": "Beras premium",
+      "brand": "Komoditas pasar",
+      "productName": "Beras premium",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 15500,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "beras-medium",
+      "commodity": "Beras medium",
+      "brand": "Komoditas pasar",
+      "productName": "Beras medium",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 12500,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "gula",
+      "commodity": "Gula kristal putih",
+      "brand": "Komoditas pasar",
+      "productName": "Gula kristal putih",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 18000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "minyak-curah",
+      "commodity": "Minyak goreng curah",
+      "brand": "Komoditas pasar",
+      "productName": "Minyak goreng curah",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 20000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "minyakita",
+      "commodity": "Minyakita",
+      "brand": "Komoditas pasar",
+      "productName": "Minyakita",
+      "size": "1 liter",
+      "unit": "liter",
+      "price": 15700,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "ayam",
+      "commodity": "Daging ayam ras",
+      "brand": "Komoditas pasar",
+      "productName": "Daging ayam ras",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 38000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "telur",
+      "commodity": "Telur ayam ras",
+      "brand": "Komoditas pasar",
+      "productName": "Telur ayam ras",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 25000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "sapi",
+      "commodity": "Daging sapi paha belakang",
+      "brand": "Komoditas pasar",
+      "productName": "Daging sapi paha belakang",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 130000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "cabai-keriting",
+      "commodity": "Cabai merah keriting",
+      "brand": "Komoditas pasar",
+      "productName": "Cabai merah keriting",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 60000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "cabai-besar",
+      "commodity": "Cabai merah besar",
+      "brand": "Komoditas pasar",
+      "productName": "Cabai merah besar",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 30000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "cabai-rawit",
+      "commodity": "Cabai rawit merah",
+      "brand": "Komoditas pasar",
+      "productName": "Cabai rawit merah",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 60000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "45",
       "location": "Pasar Baru",
@@ -23,16 +243,256 @@
       "productName": "Bawang merah",
       "size": "1 kg",
       "unit": "kg",
+      "price": 33000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "bawang-putih",
+      "commodity": "Bawang putih",
+      "brand": "Komoditas pasar",
+      "productName": "Bawang putih",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 30000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "45",
+      "location": "Pasar Baru",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "lpg",
+      "commodity": "LPG 3 kg",
+      "brand": "Komoditas pasar",
+      "productName": "LPG 3 kg",
+      "size": "1 tabung",
+      "unit": "tabung",
+      "price": 20000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Baru, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=45"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "beras-premium",
+      "commodity": "Beras premium",
+      "brand": "Komoditas pasar",
+      "productName": "Beras premium",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 15000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "beras-medium",
+      "commodity": "Beras medium",
+      "brand": "Komoditas pasar",
+      "productName": "Beras medium",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 12800,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "gula",
+      "commodity": "Gula kristal putih",
+      "brand": "Komoditas pasar",
+      "productName": "Gula kristal putih",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 17000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "minyak-curah",
+      "commodity": "Minyak goreng curah",
+      "brand": "Komoditas pasar",
+      "productName": "Minyak goreng curah",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 14000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "ayam",
+      "commodity": "Daging ayam ras",
+      "brand": "Komoditas pasar",
+      "productName": "Daging ayam ras",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 38000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "telur",
+      "commodity": "Telur ayam ras",
+      "brand": "Komoditas pasar",
+      "productName": "Telur ayam ras",
+      "size": "1 kg",
+      "unit": "kg",
       "price": 27000,
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
-      "address": "Pasar Baru, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=45"
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "sapi",
+      "commodity": "Daging sapi paha belakang",
+      "brand": "Komoditas pasar",
+      "productName": "Daging sapi paha belakang",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 115000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "cabai-keriting",
+      "commodity": "Cabai merah keriting",
+      "brand": "Komoditas pasar",
+      "productName": "Cabai merah keriting",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 35000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "cabai-besar",
+      "commodity": "Cabai merah besar",
+      "brand": "Komoditas pasar",
+      "productName": "Cabai merah besar",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 30000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "cabai-rawit",
+      "commodity": "Cabai rawit merah",
+      "brand": "Komoditas pasar",
+      "productName": "Cabai rawit merah",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 55000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "46",
       "location": "Pasar Kota",
@@ -43,16 +503,56 @@
       "productName": "Bawang merah",
       "size": "1 kg",
       "unit": "kg",
-      "price": 27000,
+      "price": 30000,
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Kota, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=46"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "bawang-putih",
+      "commodity": "Bawang putih",
+      "brand": "Komoditas pasar",
+      "productName": "Bawang putih",
+      "size": "1 kg",
+      "unit": "kg",
+      "price": 30000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
+      "area": "gresik",
+      "marketId": "46",
+      "location": "Pasar Kota",
+      "sourceType": "pasar rakyat",
+      "commodityKey": "lpg",
+      "commodity": "LPG 3 kg",
+      "brand": "Komoditas pasar",
+      "productName": "LPG 3 kg",
+      "size": "1 tabung",
+      "unit": "tabung",
+      "price": 20000,
+      "priceType": "survei",
+      "stockStatus": "terpantau",
+      "confidence": "resmi-pasar",
+      "observedAt": "2026-12-06",
+      "address": "Pasar Kota, Kabupaten Gresik",
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=46"
+    },
+    {
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -67,12 +567,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -87,12 +587,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -107,12 +607,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -127,12 +627,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -147,12 +647,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -167,12 +667,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -187,12 +687,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -207,12 +707,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -227,12 +727,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -247,12 +747,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -267,12 +767,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -287,12 +787,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -307,12 +807,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "gresik",
       "marketId": "123",
       "location": "Pasar Sidomoro",
@@ -327,12 +827,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidomoro, Kabupaten Gresik",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=gresikkab&pasar=123"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=gresikkab&pasar=123"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -347,12 +847,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -367,12 +867,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -387,12 +887,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -407,12 +907,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -427,12 +927,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -447,12 +947,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -467,12 +967,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -487,12 +987,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -507,12 +1007,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -527,12 +1027,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -547,12 +1047,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -567,12 +1067,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -587,12 +1087,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "53",
       "location": "Pasar Sidoharjo",
@@ -607,12 +1107,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Sidoharjo, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=53"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=53"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -627,12 +1127,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -647,12 +1147,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -667,12 +1167,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -687,12 +1187,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -707,12 +1207,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -727,12 +1227,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -747,12 +1247,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -767,12 +1267,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -787,12 +1287,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -807,12 +1307,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -827,12 +1327,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -847,12 +1347,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -867,12 +1367,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "54",
       "location": "Pasar Babat",
@@ -887,12 +1387,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Babat, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=54"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=54"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -907,12 +1407,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -927,12 +1427,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -947,12 +1447,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -967,12 +1467,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -987,12 +1487,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -1007,12 +1507,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -1027,12 +1527,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -1047,12 +1547,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -1067,12 +1567,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -1087,12 +1587,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -1107,12 +1607,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -1127,12 +1627,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -1147,12 +1647,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "55",
       "location": "Pasar Blimbing",
@@ -1167,12 +1667,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Blimbing, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=55"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=55"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1187,12 +1687,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1207,12 +1707,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1227,12 +1727,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1247,12 +1747,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1267,12 +1767,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1287,12 +1787,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1307,12 +1807,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1327,12 +1827,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1347,12 +1847,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1367,12 +1867,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1387,12 +1887,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1407,12 +1907,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1427,12 +1927,12 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "area": "lamongan",
       "marketId": "121",
       "location": "Pasar Mantup",
@@ -1447,9 +1947,9 @@
       "priceType": "survei",
       "stockStatus": "terpantau",
       "confidence": "resmi-pasar",
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-06",
       "address": "Pasar Mantup, Kabupaten Lamongan",
-      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-04&kabkota=lamongankab&pasar=121"
+      "sourceUrl": "https://siskaperbapo.indagjatim.com/display/show/?tanggal=2026-12-06&kabkota=lamongankab&pasar=121"
     }
   ],
   "trends": [
@@ -1458,20 +1958,20 @@
       "commodityKey": "beras-premium",
       "commodity": "Beras premium",
       "unit": "kg",
-      "latestPrice": 15000.0,
-      "previousAverage": 15166.666666666666,
-      "changePercent": -1.098901098901095,
-      "signal": "MURAH",
-      "reason": "Harga dekat titik terendah pada riwayat yang tersimpan."
+      "latestPrice": 15166.666666666666,
+      "previousAverage": 15142.857142857143,
+      "changePercent": 0.15723270440251,
+      "signal": "NORMAL",
+      "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
     {
       "area": "gresik",
       "commodityKey": "beras-medium",
       "commodity": "Beras medium",
       "unit": "kg",
-      "latestPrice": 12500.0,
-      "previousAverage": 12600.0,
-      "changePercent": -0.7936507936507936,
+      "latestPrice": 12600.0,
+      "previousAverage": 12585.714285714286,
+      "changePercent": 0.11350737797956453,
       "signal": "MURAH",
       "reason": "Harga dekat titik terendah pada riwayat yang tersimpan."
     },
@@ -1480,22 +1980,22 @@
       "commodityKey": "gula",
       "commodity": "Gula kristal putih",
       "unit": "kg",
-      "latestPrice": 18000.0,
-      "previousAverage": 17523.809523809523,
-      "changePercent": 2.717391304347831,
-      "signal": "WASPADA NAIK",
-      "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
+      "latestPrice": 17666.666666666668,
+      "previousAverage": 17595.238095238095,
+      "changePercent": 0.40595399188092607,
+      "signal": "NORMAL",
+      "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
     {
       "area": "gresik",
       "commodityKey": "minyak-curah",
       "commodity": "Minyak goreng curah",
       "unit": "kg",
-      "latestPrice": 20000.0,
-      "previousAverage": 18000.0,
-      "changePercent": 11.11111111111111,
-      "signal": "WASPADA NAIK",
-      "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
+      "latestPrice": 18000.0,
+      "previousAverage": 18285.714285714286,
+      "changePercent": -1.5625000000000027,
+      "signal": "NORMAL",
+      "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
     {
       "area": "gresik",
@@ -1513,20 +2013,20 @@
       "commodityKey": "ayam",
       "commodity": "Daging ayam ras",
       "unit": "kg",
-      "latestPrice": 35000.0,
-      "previousAverage": 36380.95238095238,
-      "changePercent": -3.795811518324609,
-      "signal": "MURAH",
-      "reason": "Harga dekat titik terendah pada riwayat yang tersimpan."
+      "latestPrice": 37000.0,
+      "previousAverage": 36190.47619047619,
+      "changePercent": 2.236842105263157,
+      "signal": "WASPADA NAIK",
+      "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
     {
       "area": "gresik",
       "commodityKey": "telur",
       "commodity": "Telur ayam ras",
       "unit": "kg",
-      "latestPrice": 27000.0,
-      "previousAverage": 24714.285714285714,
-      "changePercent": 9.2485549132948,
+      "latestPrice": 26333.333333333332,
+      "previousAverage": 25047.61904761905,
+      "changePercent": 5.133079847908732,
       "signal": "WASPADA NAIK",
       "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
@@ -1535,22 +2035,22 @@
       "commodityKey": "sapi",
       "commodity": "Daging sapi paha belakang",
       "unit": "kg",
-      "latestPrice": 135000.0,
-      "previousAverage": 126666.66666666667,
-      "changePercent": 6.578947368421048,
-      "signal": "WASPADA NAIK",
-      "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
+      "latestPrice": 126666.66666666667,
+      "previousAverage": 127857.14285714286,
+      "changePercent": -0.9310986964618196,
+      "signal": "NORMAL",
+      "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
     {
       "area": "gresik",
       "commodityKey": "cabai-keriting",
       "commodity": "Cabai merah keriting",
       "unit": "kg",
-      "latestPrice": 51000.0,
-      "previousAverage": 49761.904761904756,
-      "changePercent": 2.488038277511974,
-      "signal": "WASPADA NAIK",
-      "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
+      "latestPrice": 48666.666666666664,
+      "previousAverage": 49428.57142857143,
+      "changePercent": -1.541425818882469,
+      "signal": "NORMAL",
+      "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
     {
       "area": "gresik",
@@ -1558,8 +2058,8 @@
       "commodity": "Cabai merah besar",
       "unit": "kg",
       "latestPrice": 30000.0,
-      "previousAverage": 30333.333333333336,
-      "changePercent": -1.0989010989011068,
+      "previousAverage": 30142.85714285714,
+      "changePercent": -0.47393364928909437,
       "signal": "NORMAL",
       "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
@@ -1568,9 +2068,9 @@
       "commodityKey": "cabai-rawit",
       "commodity": "Cabai rawit merah",
       "unit": "kg",
-      "latestPrice": 60000.0,
+      "latestPrice": 58333.333333333336,
       "previousAverage": 53761.904761904756,
-      "changePercent": 11.603188662533228,
+      "changePercent": 8.503100088573975,
       "signal": "WASPADA NAIK",
       "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
@@ -1579,22 +2079,22 @@
       "commodityKey": "bawang-merah",
       "commodity": "Bawang merah",
       "unit": "kg",
-      "latestPrice": 28333.333333333332,
-      "previousAverage": 30142.85714285714,
-      "changePercent": -6.0031595576619265,
-      "signal": "NORMAL",
-      "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
+      "latestPrice": 31333.333333333332,
+      "previousAverage": 29714.285714285714,
+      "changePercent": 5.448717948717947,
+      "signal": "WASPADA NAIK",
+      "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
     {
       "area": "gresik",
       "commodityKey": "bawang-putih",
       "commodity": "Bawang putih",
       "unit": "kg",
-      "latestPrice": 27000.0,
-      "previousAverage": 28857.14285714286,
-      "changePercent": -6.435643564356441,
-      "signal": "MURAH",
-      "reason": "Harga dekat titik terendah pada riwayat yang tersimpan."
+      "latestPrice": 29000.0,
+      "previousAverage": 28523.809523809527,
+      "changePercent": 1.6694490818029952,
+      "signal": "NORMAL",
+      "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
     {
       "area": "gresik",
@@ -1668,8 +2168,8 @@
       "commodity": "Daging ayam ras",
       "unit": "kg",
       "latestPrice": 39500.0,
-      "previousAverage": 38214.28571428572,
-      "changePercent": 3.364485981308403,
+      "previousAverage": 38428.57142857143,
+      "changePercent": 2.7881040892193334,
       "signal": "WASPADA NAIK",
       "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
@@ -1679,8 +2179,8 @@
       "commodity": "Telur ayam ras",
       "unit": "kg",
       "latestPrice": 25500.0,
-      "previousAverage": 23428.571428571428,
-      "changePercent": 8.841463414634152,
+      "previousAverage": 23750.0,
+      "changePercent": 7.368421052631578,
       "signal": "WASPADA NAIK",
       "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
@@ -1690,8 +2190,8 @@
       "commodity": "Daging sapi paha belakang",
       "unit": "kg",
       "latestPrice": 133750.0,
-      "previousAverage": 131607.14285714287,
-      "changePercent": 1.6282225237449024,
+      "previousAverage": 131964.2857142857,
+      "changePercent": 1.3531799729364036,
       "signal": "NORMAL",
       "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
@@ -1701,8 +2201,8 @@
       "commodity": "Cabai merah keriting",
       "unit": "kg",
       "latestPrice": 43500.0,
-      "previousAverage": 41750.0,
-      "changePercent": 4.191616766467066,
+      "previousAverage": 42000.0,
+      "changePercent": 3.571428571428571,
       "signal": "WASPADA NAIK",
       "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
@@ -1712,8 +2212,8 @@
       "commodity": "Cabai merah besar",
       "unit": "kg",
       "latestPrice": 34000.0,
-      "previousAverage": 34071.42857142857,
-      "changePercent": -0.209643605870024,
+      "previousAverage": 34178.57142857143,
+      "changePercent": -0.522466039707416,
       "signal": "NORMAL",
       "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
     },
@@ -1723,10 +2223,10 @@
       "commodity": "Cabai rawit merah",
       "unit": "kg",
       "latestPrice": 58000.0,
-      "previousAverage": 57250.0,
-      "changePercent": 1.3100436681222707,
-      "signal": "NORMAL",
-      "reason": "Belum ada sinyal kenaikan kuat atau titik murah baru."
+      "previousAverage": 56571.42857142857,
+      "changePercent": 2.5252525252525233,
+      "signal": "WASPADA NAIK",
+      "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
     {
       "area": "lamongan",
@@ -1734,8 +2234,8 @@
       "commodity": "Bawang merah",
       "unit": "kg",
       "latestPrice": 30000.0,
-      "previousAverage": 28071.428571428572,
-      "changePercent": 6.870229007633584,
+      "previousAverage": 28357.14285714286,
+      "changePercent": 5.793450881612085,
       "signal": "WASPADA NAIK",
       "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
@@ -1745,8 +2245,8 @@
       "commodity": "Bawang putih",
       "unit": "kg",
       "latestPrice": 30000.0,
-      "previousAverage": 28714.285714285714,
-      "changePercent": 4.477611940298509,
+      "previousAverage": 28928.571428571428,
+      "changePercent": 3.7037037037037077,
       "signal": "WASPADA NAIK",
       "reason": "Harga terbaru minimal 2% di atas rata-rata tujuh hari."
     },
